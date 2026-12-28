@@ -123,6 +123,7 @@ ro.crypto.volume.filenames_mode=aes-256-cts
 
 # Fingerprint
 persist.vendor.fingerprint.type=side
+persist.vendor.fingerprint.sensor_modules=fpc,goodix
 
 # FUSE passthrough
 persist.sys.fuse.passthrough.enable=true
