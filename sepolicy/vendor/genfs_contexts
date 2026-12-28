@@ -62,10 +62,6 @@ genfscon sysfs /devices/virtual/input/input3/wakeup                             
 genfscon sysfs /devices/platform/rt-pd-manager/typec/port0                                       u:object_r:sysfs_usb_nonplat:s0
 
 # Wakeup (Xiaomi-specific charger/gauge chips not covered by common MTK genfs_contexts)
-genfscon sysfs /devices/platform/1101a000.i2c11/i2c-11/11-005b/power_supply/bq2597x-master/wakeup28    u:object_r:sysfs_wakeup:s0
-genfscon sysfs /devices/platform/1101a000.i2c11/i2c-11/11-0051/power_supply/bq2597x-slave/wakeup30     u:object_r:sysfs_wakeup:s0
-genfscon sysfs /devices/platform/11cb1000.i2c9/i2c-9/9-0055/power_supply/bms/wakeup27                   u:object_r:sysfs_wakeup:s0
-genfscon sysfs /devices/platform/11015000.i2c0/i2c-0/0-0035/power_supply/Charger_Identify/wakeup37     u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/1101a000.i2c11/i2c-11/11-005b/wakeup                                    u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/1101a000.i2c11/i2c-11/11-0051/wakeup                                    u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11201000.mtu3_0/wakeup                                                  u:object_r:sysfs_wakeup:s0
@@ -75,3 +71,11 @@ genfscon sysfs /devices/platform/mtk_lpm/mtk_cpuidle_pm/wakeup                  
 genfscon sysfs /devices/platform/11f00000.i2c5/i2c-5/5-0034/wakeup                                        u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11f00000.i2c5/i2c-5/5-0034/mt6360_pmu_chg.2.auto/wakeup                  u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/mt_charger/wakeup                                                       u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/10800000.adsp_core0/wakeup                                          u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/19030000.vpu_core0/wakeup                                           u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/19031000.vpu_core1/wakeup                                           u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/19032000.vpu_core2/wakeup                                           u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/1a000000.camsys/wakeup                                              u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/usb0/wakeup                                                         u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/1101a000.i2c11/i2c-11/11-0051/power_supply/bq2597x-slave/wakeup     u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/15020000.imgsys_config/wakeup                                       u:object_r:sysfs_wakeup:s0
